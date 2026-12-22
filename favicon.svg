@@ -1,8 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="84 84.79 856 856" role="img" aria-label="Totem">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="61 61.79 902 902" role="img" aria-label="Totem">
   <style>
-    g { fill: #111317; }
-    @media (prefers-color-scheme: dark) { g { fill: #F7F7F5; } }
+    /* The plate keeps the mark readable where a browser ignores the theme. */
+    rect { fill: #111317; }
+    g { fill: #F7F7F5; }
+    @media (prefers-color-scheme: light) {
+      rect { fill: #F7F7F5; }
+      g { fill: #111317; }
+    }
   </style>
+  <rect x="61" y="61.79" width="902" height="902" rx="180"/>
   <g>
     <polygon points="512,165.8 605.38,327.61 512,489.3 418.62,327.61"/>
     <polygon points="471.67,489.54 512,553.77 552.33,489.54 552.33,796.65 512,859.78 471.67,796.65"/>
